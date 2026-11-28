@@ -7,7 +7,7 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** Last commits were wiring up ocf-py schema tests and shipping the OCF website. Quiet stretch now — processing what comes next with the conversation format.
+> 📚 **Now:** Last commits were 11 days back on ocf-py and the website. Likely reviewing how the conversation format spec and tooling fit together, mapping next moves.
 >
 > *Updated: 2026-11-28*
 <!-- NOW:END -->
