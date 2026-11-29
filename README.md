@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** Last commits were 11 days back on ocf-py and the website. Likely reviewing how the conversation format spec and tooling fit together, mapping next moves.
+> 📚 **Now:** Twelve days quiet on commits. The OCF ecosystem is taking shape—ocf-py handles schema and session logic, website is live. Likely reading and planning rather than shipping at the moment.
 >
-> *Updated: 2026-11-28*
+> *Updated: 2026-11-29*
 <!-- NOW:END -->
 
 ---
