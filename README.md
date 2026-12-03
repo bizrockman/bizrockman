@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** 14 days quiet on commits. Likely deep in design for open-conversation-format — the website landed, ocf-py has schema tests and Codex Desktop session handling. Reading through what's next.
+> 📚 **Now:** Last commits were on the OCF website and parser schema. Quiet stretch now — likely reviewing how the pieces fit together and what comes next.
 >
-> *Updated: 2026-12-02*
+> *Updated: 2026-12-03*
 <!-- NOW:END -->
 
 ---
