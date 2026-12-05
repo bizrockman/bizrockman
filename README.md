@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** Last commits were on the OCF website and parser schema. Quiet stretch now — likely reviewing how the pieces fit together and what comes next.
+> 📚 **Now:** Last push was 17 days back — ocf-py and website both idle. Likely sketching next moves or reading through related specs. Check back soon for the next phase.
 >
-> *Updated: 2026-12-03*
+> *Updated: 2026-12-05*
 <!-- NOW:END -->
 
 ---
