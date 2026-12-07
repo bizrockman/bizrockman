@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** 18 days since last commit. Working through open-conversation-format architecture — ocf-py and website repo groundwork laid. Likely in design/planning mode.
+> 📚 **Now:** Last push was three weeks back on ocf-py and the OCF website. Likely deep in design notes or reading — no active commits yet.
 >
-> *Updated: 2026-12-05*
+> *Updated: 2026-12-07*
 <!-- NOW:END -->
 
 ---
