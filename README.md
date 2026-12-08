@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** Last push was three weeks back on ocf-py and the OCF website. Likely deep in design notes or reading — no active commits yet.
+> 📚 **Now:** 20 days between commits — head in the OCF spec and architecture. Codex session handling and website scaffolding done. Reading through conversation format patterns in existing systems.
 >
-> *Updated: 2026-12-07*
+> *Updated: 2026-12-08*
 <!-- NOW:END -->
 
 ---
