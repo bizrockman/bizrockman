@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** 20 days between commits — head in the OCF spec and architecture. Codex session handling and website scaffolding done. Reading through conversation format patterns in existing systems.
+> 📚 **Now:** 21 days since last commit. Danny's heads-down on design — ocf-py and the OCF website shipped, now thinking through what comes after the Codex Desktop integration.
 >
-> *Updated: 2026-12-08*
+> *Updated: 2026-12-09*
 <!-- NOW:END -->
 
 ---
