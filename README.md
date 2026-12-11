@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** Twenty-two days since last commit. Likely deep in design or spec work for the open-conversation-format project. Last push covered Codex session handling and the website foundation.
+> 🧠 **Now:** Quiet spell on commits — last work touched ocf-py schema tests and the OCF website. Likely heads-down on design or planning what comes next.
 >
-> *Updated: 2026-12-10*
+> *Updated: 2026-12-11*
 <!-- NOW:END -->
 
 ---
