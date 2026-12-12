@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 🧠 **Now:** Quiet spell on commits — last work touched ocf-py schema tests and the OCF website. Likely heads-down on design or planning what comes next.
+> 📚 **Now:** 24 days since last commit. Building out ocf-py and the OCF website, then went quiet. Likely reading, thinking through what's next.
 >
-> *Updated: 2026-12-11*
+> *Updated: 2026-12-12*
 <!-- NOW:END -->
 
 ---
