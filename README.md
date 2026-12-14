@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** Last commits were 25 days back — working through open-conversation-format architecture. Building out ocf-py schema and website foundations. Likely deep in design docs and spec work right now.
+> 📚 **Now:** 26 days quiet on commits. Deep in design thinking for open-conversation-format. Notes accumulating — next phase involves parser architecture and agent session handling.
 >
-> *Updated: 2026-12-13*
+> *Updated: 2026-12-14*
 <!-- NOW:END -->
 
 ---
