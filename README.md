@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** 26 days quiet on commits. Deep in design thinking for open-conversation-format. Notes accumulating — next phase involves parser architecture and agent session handling.
+> 🛠️ **Now:** Patching ocf-py to recover conversation titles from SQLite state files and handle Codex Desktop's agent copies. Added Antigravity adapter and Linux server support in the same push.
 >
-> *Updated: 2026-12-14*
+> *Updated: 2026-12-15*
 <!-- NOW:END -->
 
 ---
