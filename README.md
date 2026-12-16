@@ -7,7 +7,7 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 🛠️ **Now:** Shipping the Antigravity adapter and Linux server support in ocf-py. Working through state sync edge cases — missing titles in the codex when indexes are incomplete.
+> 🛠️ **Now:** Fixing codex title extraction and wiring up API key discovery in ocf-py. Added Antigravity adapter and Linux server support. Still active.
 >
 > *Updated: 2026-12-16*
 <!-- NOW:END -->
