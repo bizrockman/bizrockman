@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 🛠️ **Now:** Patching ocf-py to recover conversation titles from SQLite state files and handle Codex Desktop's agent copies. Added Antigravity adapter and Linux server support in the same push.
+> 🛠️ **Now:** Shipping the Antigravity adapter and Linux server support in ocf-py. Working through state sync edge cases — missing titles in the codex when indexes are incomplete.
 >
-> *Updated: 2026-12-15*
+> *Updated: 2026-12-16*
 <!-- NOW:END -->
 
 ---
