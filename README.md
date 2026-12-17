@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 🛠️ **Now:** Fixing codex title extraction and wiring up API key discovery in ocf-py. Added Antigravity adapter and Linux server support. Still active.
+> 🧠 **Now:** Quiet stretch on commits. Working through OCF sync patterns and the Antigravity adapter design. Notes accumulating on state recovery from SQLite.
 >
-> *Updated: 2026-12-16*
+> *Updated: 2026-12-17*
 <!-- NOW:END -->
 
 ---
