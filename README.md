@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 🧠 **Now:** Quiet stretch on commits. Working through OCF sync patterns and the Antigravity adapter design. Notes accumulating on state recovery from SQLite.
+> 📚 **Now:** Quiet on commits — working through Antigravity adapter design and SQLite state handling in ocf-py. Mapping out Linux server support next.
 >
-> *Updated: 2026-12-17*
+> *Updated: 2026-12-18*
 <!-- NOW:END -->
 
 ---
