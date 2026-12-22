@@ -7,7 +7,7 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** No commits in a week — deep in ocf-py design work. Mapping out antigravity adapter patterns and state management across sync layers.
+> 📚 **Now:** Quiet stretch on commits. Last work landed Antigravity adapter and Linux server support in ocf-py, plus environment key discovery. Heads-down on design notes for what comes next.
 >
 > *Updated: 2026-12-22*
 <!-- NOW:END -->
