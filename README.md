@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** Quiet stretch on commits. Last work landed Antigravity adapter and Linux server support in ocf-py, plus environment key discovery. Heads-down on design notes for what comes next.
+> 📚 **Now:** Quiet on commits — deep in ocf-py design work. Mapping out adapter patterns and service discovery for the conversation format layer.
 >
-> *Updated: 2026-12-22*
+> *Updated: 2026-12-23*
 <!-- NOW:END -->
 
 ---
