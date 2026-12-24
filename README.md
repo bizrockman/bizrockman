@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** Quiet on commits — deep in ocf-py design work. Mapping out adapter patterns and service discovery for the conversation format layer.
+> 📚 **Now:** Ten days since last commit — Danny's in the thinking phase. Working through design notes on the Antigravity adapter and what comes after Linux server support lands.
 >
-> *Updated: 2026-12-23*
+> *Updated: 2026-12-24*
 <!-- NOW:END -->
 
 ---
