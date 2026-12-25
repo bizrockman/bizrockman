@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** Ten days since last commit — Danny's in the thinking phase. Working through design notes on the Antigravity adapter and what comes after Linux server support lands.
+> 📚 **Now:** Quiet on commits — Danny's been reading through the ocf-py sync layer and thinking about adapter patterns. Next move on the drawing board.
 >
-> *Updated: 2026-12-24*
+> *Updated: 2026-12-25*
 <!-- NOW:END -->
 
 ---
