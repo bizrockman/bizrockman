@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** Quiet on commits — 13 days back. Last work was ocf-py fixes and Linux server support. Likely reading, thinking through architecture decisions.
+> 📚 **Now:** Quiet on commits for two weeks. ocf-py has the Antigravity adapter and Linux support in place. Likely mapping out what comes next.
 >
-> *Updated: 2026-12-27*
+> *Updated: 2026-12-29*
 <!-- NOW:END -->
 
 ---
