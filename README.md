@@ -7,9 +7,9 @@
 > — *"Don't do anything a computer can do better."*
 
 <!-- NOW:START -->
-> 📚 **Now:** Quiet stretch on commits. Last work was on ocf-py — antigravity adapter, sync improvements, codex fixes. Likely thinking through the next architecture move.
+> 📚 **Now:** Quiet on commits — deep in ocf-py architecture notes. Thinking through state management and adapter patterns for the sync layer.
 >
-> *Updated: 2026-12-31*
+> *Updated: 2027-01-01*
 <!-- NOW:END -->
 
 ---
